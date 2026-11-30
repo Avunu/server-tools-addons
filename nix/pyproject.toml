@@ -133,6 +133,7 @@ constraint-dependencies = ["setuptools<81"]
     "odoo-addon-storage_file_swap_backend_queue" = { path = "../.odoo-nix/modules/storage/storage_file_swap_backend_queue" }
     "odoo-addon-storage_image" = { path = "../.odoo-nix/modules/storage/storage_image" }
     "odoo-addon-storage_image_product" = { path = "../.odoo-nix/modules/storage/storage_image_product" }
+    "odoo-addon-storage_image_product_server_env" = { path = "../.odoo-nix/modules/storage/storage_image_product_server_env" }
     "odoo-addon-storage_media" = { path = "../.odoo-nix/modules/storage/storage_media" }
     "odoo-addon-storage_media_product" = { path = "../.odoo-nix/modules/storage/storage_media_product" }
     "odoo-addon-storage_thumbnail" = { path = "../.odoo-nix/modules/storage/storage_thumbnail" }
