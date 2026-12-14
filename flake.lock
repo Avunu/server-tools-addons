@@ -454,11 +454,11 @@
     "oca-storage": {
       "flake": false,
       "locked": {
-        "lastModified": 1795171744,
-        "narHash": "sha256-yv2CYzBrF0f9eKVCRoUkIdJVhUWJMwrxfS7cEoCtr9Q=",
+        "lastModified": 1796375800,
+        "narHash": "sha256-JWccnKY1VQzw7+Nl4nZaHax8zXC7rcWYcTm7NIaZC44=",
         "owner": "OCA",
         "repo": "storage",
-        "rev": "3d6d397176413f4fb6c0113a35c34e530d584ec5",
+        "rev": "8e8301f4e4ea8a45087918915d91edb31384953a",
         "type": "github"
       },
       "original": {
