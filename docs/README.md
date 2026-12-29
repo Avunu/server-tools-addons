@@ -12,13 +12,23 @@ anyone to use. The repository extends
 [OCA/server-tools](https://github.com/OCA/server-tools): the module adds a backup method
 to its `auto_backup`.
 
-## Modules
+<!-- odoo-nix:begin addons -->
 
-| Module                                                | What it does                                                                                                                                                                                                                     | Licence           |
-| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [`auto_backup_fs_storage`](auto_backup_fs_storage.md) | Adds an FS Storage method to OCA `auto_backup`: scheduled database dumps go to any `fs.storage` (S3 and other fsspec protocols), with credentials read from environment variables and the same retention as the built-in methods | AGPL-3.0-or-later |
+<!-- prettier-ignore-start -->
 
-Each module's README explains why it exists and how it works.
+## Addons
+
+### [Auto Backup - FS Storage](auto_backup_fs_storage.md)
+
+`auto_backup_fs_storage`
+
+Adds an **FS Storage** method to OCA's `auto_backup`: scheduled database dumps are
+written to any `fs.storage` (S3 and other fsspec protocols), with the same retention
+(`days_to_keep`) as the built-in local and SFTP methods.
+
+<!-- prettier-ignore-end -->
+
+<!-- odoo-nix:end addons -->
 
 ## Branches
 
