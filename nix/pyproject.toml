@@ -171,3 +171,7 @@ profile = "github:Avunu/odoo-standards-profile/release"
 
 [tool.odoo-nix.icons]
 src-icon = "assets/icons/server-tools-addons.png"
+
+[tool.odoo-nix.readme]
+title = "Avunu server tools addons"
+tagline = "Scheduled Odoo database backups to S3 and other storage"
